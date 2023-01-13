@@ -4,8 +4,8 @@ jutils will release at `v1.0.0` when each of the submodules contain useful funct
 
 - [`0.0.0` (12.30.2022)](#000-12302022)
   - [`0.0.1` (01.06.2023)](#001-01062023)
-- [`0.1.0` - _The Hello, World! update_ (01.08.2023)](#010-the-hello-world-update-01082023)
-- [`0.2.0` - _The Color update_ (01.12.2023)](#020-the-color-update-01122023)
+- [`0.1.0` - _The Hello, World! update_ (01.08.2023)](#010---the-hello-world-update-01082023)
+- [`0.2.0` - _The Color update_ (01.12.2023)](#020---the-color-update-01122023)
 
 ## `0.0.0` (12.30.2022)
 
