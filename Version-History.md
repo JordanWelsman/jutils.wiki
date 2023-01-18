@@ -1,4 +1,4 @@
-jutils will release at `v1.0.0` when each of the submodules contain useful functions.
+> `jutils` will release at `v1.0.0` when each of the submodules contain useful functions.
 
 ## Table of Contents
 
