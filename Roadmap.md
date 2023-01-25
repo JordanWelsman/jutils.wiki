@@ -69,19 +69,19 @@ This is a rough plan of the next versions of jutils. This module is intended to 
 ### Data structures
 
 - [ ] Implement [data structures](https://www.geeksforgeeks.org/data-structures/)
-  - Circular buffer
-  - Graph
-  - Hashmap
-  - Heap
-  - Linked list
-  - Multimap
-  - Multiset (Bag)
-  - Queue
-  - Self-organizing list
-  - Skip list
-  - Stack
-  - Tree
-  - Trie
+  - [ ] Circular buffer
+  - [ ] Graph
+  - [ ] Hashmap
+  - [ ] Heap
+  - [ ] Linked list
+  - [ ] Multimap
+  - [ ] Multiset (Bag)
+  - [ ] Queue
+  - [ ] Self-organizing list
+  - [ ] Skip list
+  - [ ] Stack
+  - [ ] Tree
+  - [ ] Trie
 
 ### Language
 
