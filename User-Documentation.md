@@ -16,48 +16,48 @@ from jutl import formatting
 
 ### Averages
 
-> Main article: [Averages](Averages)
+> _Main article: [Averages](Averages)_
 
 ### Calculators
 
-> Main article: [Calculators](Calculators)
+> _Main article: [Calculators](Calculators)_
 
 ### Converters
 
-> Main article: [Converters](Converters)
+> _Main article: [Converters](Converters)_
 
 ### Cryptography
 
-> Main article: [Cryptography](Cryptography)
+> _Main article: [Cryptography](Cryptography)_
 
 ### Data structures
 
-> Main article: [Data Structures](Data-Structures)
+> _Main article: [Data Structures](Data-Structures)_
 
 ### Formatting
 
-> Main article: [Formatting](Formatting)
+> _Main article: [Formatting](Formatting)_
 
 ### Language
 
-> Main article: [Language](Language)
+> _Main article: [Language](Language)_
 
 ### Logic
 
-> Main article: [Logic](Logic)
+> _Main article: [Logic](Logic)_
 
 ### Pipelining
 
-> Main article: [Pipelining](Pipelining)
+> _Main article: [Pipelining](Pipelining)_
 
 ### Sorting algorithms
 
-> Main article: [Sorting Algorithms](Sorting-Algorithms)
+> _Main article: [Sorting Algorithms](Sorting-Algorithms)_
 
 ### Timers
 
-> Main article: [Timers](Timers)
+> _Main article: [Timers](Timers)_
 
 ### Utilities
 
-> Main article: [Utilities](Utilities)
+> _Main article: [Utilities](Utilities)_
