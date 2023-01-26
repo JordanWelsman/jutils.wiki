@@ -1,6 +1,4 @@
-## User Documentation
-
-### Getting started
+## Getting started
 
 You can install jutils with pip using the following Terminal/Command Prompt command:
 
@@ -14,50 +12,50 @@ jutils' functionality has only been elevated to the submodule level. As such, yo
 from jutl import formatting
 ```
 
-### Averages
+## Averages
 
 > _Main article: [Averages](Averages)_
 
-### Calculators
+## Calculators
 
 > _Main article: [Calculators](Calculators)_
 
-### Converters
+## Converters
 
 > _Main article: [Converters](Converters)_
 
-### Cryptography
+## Cryptography
 
 > _Main article: [Cryptography](Cryptography)_
 
-### Data structures
+## Data structures
 
 > _Main article: [Data Structures](Data-Structures)_
 
-### Formatting
+## Formatting
 
 > _Main article: [Formatting](Formatting)_
 
-### Language
+## Language
 
 > _Main article: [Language](Language)_
 
-### Logic
+## Logic
 
 > _Main article: [Logic](Logic)_
 
-### Pipelining
+## Pipelining
 
 > _Main article: [Pipelining](Pipelining)_
 
-### Sorting algorithms
+## Sorting algorithms
 
 > _Main article: [Sorting Algorithms](Sorting-Algorithms)_
 
-### Timers
+## Timers
 
 > _Main article: [Timers](Timers)_
 
-### Utilities
+## Utilities
 
 > _Main article: [Utilities](Utilities)_
