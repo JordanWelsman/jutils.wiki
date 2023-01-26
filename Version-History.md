@@ -34,6 +34,6 @@
 - `apply()` function now available in `jutl.formatting`
   - See the function's wiki page for more information
 
-## `0.3.0` - _The Time Flies update (tbc)
+## `0.3.0` - _The Time Flies update_ (tbc)
 
 ## `0.4.0` - _The Pipeline update_ (tbc)
