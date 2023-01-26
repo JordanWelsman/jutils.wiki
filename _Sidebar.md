@@ -1,4 +1,4 @@
-## jutils `pip install jutl`
+# jutils
 
 - [Quick start guide](Home#getting-started)
 - [User Docs](User-Docs)
