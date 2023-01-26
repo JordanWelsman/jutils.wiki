@@ -1,7 +1,7 @@
 # jutils
 
 - [Quick start guide](Home#getting-started)
-- [User Docs](User-Docs)
+- [User Docs](User-Documentation)
   - [Averages](Averages)
   - [Calculators](Calculators)
   - [Converters](Converters)
@@ -14,7 +14,7 @@
   - [Sorting Algorithms](Sorting-Algorithms)
   - [Timers](Timers)
   - [Utilities](Utilities)
-- [Developer Docs](Developer-Docs)
+- [Developer Docs](Developer-Documentation)
   - [Version History](Version-History)
     - [Latest Version](Version-History#020---the-color-update-01122023)
   - [Roadmap](Roadmap)
