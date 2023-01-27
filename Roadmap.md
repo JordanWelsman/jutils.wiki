@@ -1,5 +1,24 @@
 This is a rough plan of the next versions of jutils. This module is intended to be as useful and accessible as possible.
 
+## Upcoming releases
+
+### `0.3.0` - _The Time Flies update_ (tbc)
+
+- Timer class
+  - `start()`, `stop()`, and `reset()` functions
+  - Dunder functions for naming and representation
+- Stopwatch class
+  - `start()`, `lap()`, `stop()`, and `reset()` functions
+  - Dunder functions for naming, representation and length
+
+### `0.4.0` - _The Pipeline update_ (tbc)
+
+- Pipelining classes
+  - SIMD, MISD, and MIMD architectures
+  - `function_list` attribute for instruction ordering
+  - `threads` parameter for parallel processing
+  - Dunder functions for naming, representation and length
+
 ## Intended features
 
 ### Averages
