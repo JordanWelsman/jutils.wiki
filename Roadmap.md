@@ -19,6 +19,12 @@ This is a rough plan of the next versions of jutils. This module is intended to 
   - `threads` parameter for parallel processing
   - Dunder functions for naming, representation and length
 
+### `0.5.0` - _The Sorted update_ (tbc)
+
+- Sorting algorithm functions
+  - Selection of algorithm implementations
+  - Support for sorting various data types
+
 ## Intended features
 
 ### Averages
