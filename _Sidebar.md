@@ -1,6 +1,6 @@
 # jutils
 
-- [Quick start guide](Home#getting-started)
+- [Quick start guide](Quick-Start-Guide)
 - [User Docs](User-Documentation)
   - [Averages](Averages)
   - [Calculators](Calculators)
