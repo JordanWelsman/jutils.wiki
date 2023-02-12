@@ -1,4 +1,4 @@
-Welcome to the `jutils` wiki!
+Welcome to the jutils wiki!
 
 _Please contact [Jordan](mailto:jordan.welsman@outlook.com) if you'd like to make an edit or contribution to this project._
 
@@ -10,6 +10,8 @@ _Please contact [Jordan](mailto:jordan.welsman@outlook.com) if you'd like to mak
 
 ## Functionality
 
+The functionality of jutils is categorized into submodules. These submodules are importable and components of these submodules are also individually importable.
+
 ### Averages
 
 ### Calculators
@@ -20,10 +22,12 @@ _Please contact [Jordan](mailto:jordan.welsman@outlook.com) if you'd like to mak
 
 ### Formatting
 
-- [`Background`]()
-- [`Color`]()
-- [`Reset`]()
-- [`Text`]()
+- [`Background()`]()
+- [`Color()`]()
+- [`Reset()`]()
+- [`Text()`]()
+- [`apply()`]()
+- [`test()`]()
 
 ### Language
 
@@ -34,6 +38,9 @@ _Please contact [Jordan](mailto:jordan.welsman@outlook.com) if you'd like to mak
 ### Sorting algorithms
 
 ### Timers
+
+- [`Stopwatch()`]()
+- [`Timer()`]()
 
 ### Utilities
 
