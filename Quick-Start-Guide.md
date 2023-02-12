@@ -28,7 +28,8 @@ jutl.utilities.hello_world()
 
 This method requires you to drill down through the module's directory to call the utility you need.
 
-> Please note this method is currently being worked on.
+> **Note**
+> This method is currently being worked on.
 
 ### Method 2: Submodule import
 
