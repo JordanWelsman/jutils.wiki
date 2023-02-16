@@ -34,6 +34,14 @@
 - `apply()` function now available in `jutl.formatting`
   - See the function's wiki page for more information
 
-## `0.3.0` - _The Time Flies update_ (tbc)
+## `0.3.0` - _The Time Flies update_ (02.03.2023)
 
-## `0.4.0` - _The Pipeline update_ (tbc)
+- `Stopwatch` and `Timer` classes now available in `jutl.timers`
+  - `start()`, `lap()`, `stop()`, and `reset()` methods callable from `jutl.timers.Stopwatch()`
+  - `start()`, `pause()`, `stop()`, and `reset()` methods callable from `jutl.timers.Timer()`
+- Fixed bug which prevented users from importing sub-modules.
+
+## `0.4.0` - _The Pipeline update_ (02.15.2022)
+
+- `DataPipeline` and `InstructionPipeline` classes now available in `jutl.pipelining`
+  - `add()`, `list()`, and `remove()` methods callable from `jutl.pipelining.<class>`
