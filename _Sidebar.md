@@ -16,5 +16,5 @@
   - [Utilities](Utilities)
 - [Developer Docs](Developer-Documentation)
   - [Version History](Version-History)
-    - [Latest Version](Version-History#020---the-color-update-01122023)
+    - [Latest Version](Version-History#040---the-pipeline-update-02152023)
   - [Roadmap](Roadmap)
