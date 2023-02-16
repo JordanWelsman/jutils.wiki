@@ -4,7 +4,7 @@ This sub-module contains classes designed to allow users to construct a pipeline
 
 This class allows the user to construct a pipeline form user-defined functions.
 
-# Usage
+## Usage
 
 ```python3
 from jutl.pipelining import InstructionPipeline
