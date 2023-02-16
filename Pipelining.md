@@ -1,6 +1,6 @@
 This sub-module contains classes designed to allow users to construct a pipeline from user-defined functions.
 
-# `jutl.pipelining.InstructionPipeline()`
+# `InstructionPipeline()`
 
 This class allows the user to construct a pipeline form user-defined functions.
 
