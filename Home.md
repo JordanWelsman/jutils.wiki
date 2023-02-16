@@ -22,12 +22,12 @@ The functionality of jutils is categorized into submodules. These submodules are
 
 ### Formatting
 
-- [`Background()`]()
-- [`Color()`]()
-- [`Reset()`]()
-- [`Text()`]()
-- [`apply()`]()
-- [`test()`]()
+- [`Background()`](Formatting#jutlformattingbackground)
+- [`Color()`](Formatting#jutlformattingcolor)
+- [`Reset()`](Formatting#jutlformattingreset)
+- [`Text()`](Formatting#jutlformattingtext)
+- [`apply()`](Formatting#jutlformattingapply)
+- [`test()`](Formatting#jutlformattingtest)
 
 ### Language
 
@@ -35,13 +35,16 @@ The functionality of jutils is categorized into submodules. These submodules are
 
 ### Pipelining
 
+- [`DataPipeline()`](Pipelining#jutlpipeliningdatapipeline)
+- [`InstructionPipeline()`](Pipelining#jutlpipelininginstructionpipeline)
+
 ### Sorting algorithms
 
 ### Timers
 
-- [`Stopwatch()`]()
-- [`Timer()`]()
+- [`Stopwatch()`](Timers#jutltimersstopwatch)
+- [`Timer()`](Timers#jutltimerstimer)
 
 ### Utilities
 
-- [`hello_world()`]()
+- [`hello_world()`](Utilities#jutlutilitieshello_world)
