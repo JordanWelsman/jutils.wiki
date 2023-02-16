@@ -4,9 +4,9 @@ _Please contact [Jordan](mailto:jordan.welsman@outlook.com) if you'd like to mak
 
 ## Quick links
 
-- [Quick-start guide]()
-- [Latest release]()
-- [Version history]()
+- [Quick-start guide](Quick-Start-Guide)
+- [Latest release](Version-History#040---the-pipeline-update-02152023)
+- [Version history](Version-History)
 
 ## Functionality
 
