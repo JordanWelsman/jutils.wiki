@@ -28,7 +28,7 @@ print(Background.colors["BLUE"] + "Hello, there!" + Background.colors["DEFAULT"]
 
 ### `Background.test()`
 
-This method 
+This method lets users test the 
 
 # `Reset()`
 
@@ -94,14 +94,23 @@ This function lets the user easily format their terminal output with optional fo
 ```python3
 from jutl.formatting import apply
 
-
+print(apply(text="Hello, World!",
+            text_color="red",
+            background_color="white",
+            typography="bold"
+     )
+) # prints "Hello, World!" in bold, red text with
+    a white background and resets the styling.
 ```
 
 ## Arguments
 
-| Argument | Data type | Default | Description |
-| :------: | :-------: | :-----: | :---------- |
-| ``       |           | ``      |             |
+| Argument           | Data type | Default | Description                         |
+| :----------------: | :-------: | :-----: | :---------------------------------- |
+| `text`             | string    |         | The text to be formatted            |
+| `text_color`       | string    | `None`  | The desired color of the text       |
+| `background_color` | string    | `None`  | The desired color of the background |
+| `typography`       | string    | `None`  | The desired typography formatting   |
 
 ### Argument details
 
