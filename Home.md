@@ -20,6 +20,14 @@ The functionality of jutils is categorized into submodules. These submodules are
 
 ### Cryptography
 
+### Data structures
+
+### Exceptions
+
+- [`EmptyPipelineError`](Exceptions#emptypipelineerror)
+- [`InvalidFormattingError`](Exceptions#invalidformattingerror)
+- [`MissingInputError`](Exceptions#missinginputerror)
+
 ### Formatting
 
 - [`Background()`](Formatting#background)
