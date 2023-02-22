@@ -79,6 +79,15 @@ This is a rough plan of the next versions of jutils. This module is intended to 
     - [ ] Subtraction
     - [ ] Multiplication
     - [ ] Division
+- [ ] Implement color conversion functions
+  - [ ] (R, G, B) to #Hex
+  - [ ] #Hex to (R, G, B)
+  - [ ] (R, G, B) to (C, M, Y, K)
+  - [ ] (C, M, Y, K) to (R, G, B)
+  - [ ] (R, G, B) to (H, S, L)
+  - [ ] (H, S, L) to (R, G, B)
+  - [ ] (R, G, B) to (H, S, V)
+  - [ ] (H, S, V) to (R, G, B)
 
 ### Cryptography
 
